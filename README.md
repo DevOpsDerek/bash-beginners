@@ -112,3 +112,7 @@ Run the test suite:
 - Add `set -euo pipefail` to make scripts safer.
 - Run `shellcheck` often — it catches common mistakes early.
 - Read the tests to see how each function is expected to behave.
+
+## Licence
+
+[MIT](LICENSE). Use it, change it and share it.
